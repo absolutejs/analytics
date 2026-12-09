@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/analytics",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Typed, tenant-fenced, privacy-thresholded product and operational analytics primitives for AbsoluteJS.",
   "repository": {
     "type": "git",
@@ -24,7 +24,7 @@
     "changelog.json",
     "dist"
   ],
-  "license": "BSL-1.1",
+  "license": "BUSL-1.1",
   "publishConfig": {
     "access": "public"
   },
