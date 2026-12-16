@@ -1,0 +1,23 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/analytics",
+    "category": "analytics",
+    "tagline": "Calculate tenant-specific analytics with privacy thresholds",
+    "description": "Typed, tenant-fenced, privacy-thresholded product and operational analytics primitives for AbsoluteJS.",
+    "docsUrl": "https://github.com/absolutejs/analytics"
+  },
+  "discovery": {
+    "intents": ["calculate tenant-specific analytics with privacy thresholds"],
+    "keywords": ["analytics"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Import @absolutejs/analytics in application code."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": []
+}

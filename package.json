@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/analytics",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Typed, tenant-fenced, privacy-thresholded product and operational analytics primitives for AbsoluteJS.",
   "repository": {
     "type": "git",
@@ -15,14 +15,23 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"
-    }
+    },
+    "./manifest": {
+      "types": "./manifest.d.mts",
+      "import": "./manifest.mjs",
+      "default": "./manifest.mjs"
+    },
+    "./manifest.json": "./manifest.json"
   },
   "files": [
     "CHANGELOG.md",
     "LICENSE",
     "README.md",
     "changelog.json",
-    "dist"
+    "dist",
+    "manifest.json",
+    "manifest.mjs",
+    "manifest.d.mts"
   ],
   "license": "BUSL-1.1",
   "publishConfig": {
@@ -42,5 +51,8 @@
     "@types/bun": "^1.3.14",
     "prettier": "^3.8.3",
     "typescript": "^5.9.3"
+  },
+  "absolutejs": {
+    "manifestContract": 2
   }
 }
