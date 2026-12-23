@@ -47,3 +47,11 @@ tenant authorization, bounded query variation, retention, and erasure.
 
 `compareCohorts` requires both sample sizes to meet its configured minimum
 before it can label a directional change as a regression.
+
+## Health
+
+`@absolutejs/analytics` has no health checks of its own, and needs none: it does
+no I/O. Invalid input throws, and results say how much fell below the privacy
+threshold (`suppressedGroups`, `suppressedMeasures`) rather than silently
+leaving it out. The store that holds the events reports through its own
+package's `/health` export.
